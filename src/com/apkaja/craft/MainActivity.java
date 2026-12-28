@@ -64,7 +64,8 @@ public class MainActivity extends Activity {
             "Kertas (Paper)|3 Tebu (Sugar Cane)|3 tebu mendatar \u2192 3 kertas.",
             "Buku (Book)|3 Kertas + 1 Kulit|3 kertas mendatar, 1 kulit di tengah bawah \u2192 1 buku.",
             "Rak Buku (Bookshelf)|6 Papan Kayu + 3 Buku|3 buku di baris tengah, 3 papan di baris atas dan 3 papan di baris bawah.",
-            "Gula (Sugar)|1 Tebu|1 tebu di grid crafting \u2192 1 gula."
+            "Gula (Sugar)|1 Tebu|1 tebu di grid crafting \u2192 1 gula.",
+            "Blok Batu Bata (Bricks)|4 Batu Bata|Isi 4 slot grid 2x2 dengan batu bata (Brick) \u2192 1 blok batu bata."
     };
 
     /** nama|efek|level maks */
